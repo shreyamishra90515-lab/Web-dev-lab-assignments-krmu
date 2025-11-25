@@ -1,0 +1,174 @@
+/* =========================================================
+   Lab Assignment 2 - Portfolio Website
+   Author: Shreya mishra
+   File: style.css
+   ========================================================= */
+
+body {
+    background-color: rgb(205, 214, 242);
+    color: rgb(34, 34, 34);
+    line-height: 1.6;
+    font-family: "lato", sans-serif;
+    text-align: center;
+}
+
+header {
+    background-color: rgb(75, 0, 204);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 30px 10px;
+    border-bottom: 4px solid rgb(4, 4, 4);
+}
+
+#intro {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+#welcome {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+nav {
+    background-color:rgb(75, 0, 204);
+    border: 4px solid black;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.list1 {
+    list-style: none;
+    padding: 10px 0;
+}
+
+.list-items {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+.navs {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 6px 10px;
+}
+
+section {
+    background-color: rgb(255, 255, 255);
+    margin: 40px auto;
+    padding: 30px 80px;
+    max-width: 900px;
+    border-radius: 12px;
+    border: 2px solid rgb(63, 63, 189);
+}
+
+section h2 {
+    text-align: center;
+    color: rgb(75, 0, 204);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+#profile-image {
+    display: block;
+    margin: 15px auto;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid rgb(0, 119, 255);
+}
+
+#p1 {
+    text-align: center;
+    font-size: 16px;
+}
+
+.list2 {
+    list-style: square inside;
+    font-size: 16px;
+    line-height: 1.8;
+    color: rgb(51, 51, 51);
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th, td {
+    border: 2px solid rgb(143, 122, 255);
+    padding: 10px;
+    font-size: 15px;
+}
+
+.tablehead {
+    background-color: rgb(75, 0, 204);
+    color: rgb(255, 255, 255);
+}
+
+.f1 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+input, textarea {
+    padding: 15px;
+    font-size: 20px;
+    border: 2px solid rgb(143, 122, 255);
+    border-radius: 10px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: rgb(75, 0, 204);
+    font-size: 20px;
+}
+
+button {
+    background-color: rgb(75, 0, 204);
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: rgb(89, 8, 228);
+    color: rgb(123, 51, 51);
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 50%;
+}
+
+
+footer {
+    background-color: rgb(75, 0, 204);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    margin-top: 40px;
+}
+hr {
+    /* Properties to style the line */
+    border: none;  /* Removes default border */
+    height: 2px;   /* Thickness of the line */
+    background-color: #000;  /* Color (e.g., black) */
+    width: 100%;    }
